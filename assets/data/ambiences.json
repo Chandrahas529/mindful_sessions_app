@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Forest Focus",
+    "tag": "Focus",
+    "tags": ["Breeze", "Birdsong", "Soft Rain"],
+    "description": "Gentle forest ambience with birds and rustling leaves. Natural sounds help reduce distractions and improve concentration.",
+    "image": "assets/images/forest.webp",
+    "audio": "assets/audio/forest_focus.aac",
+    "duration": 70
+  },
+  {
+    "id": 2,
+    "title": "Ocean Waves",
+    "tag": "Calm",
+    "tags": ["Sea Breeze", "Waves", "Seagulls"],
+    "description": "Slow ocean waves rolling onto the shore. The soothing rhythm relaxes the mind and reduces stress.",
+    "image": "assets/images/ocean.jpg",
+    "audio": "assets/audio/ocean_waves.aac",
+    "duration": 205
+  },
+  {
+    "id": 3,
+    "title": "Rainfall",
+    "tag": "Sleep",
+    "tags": ["Rain", "Thunder", "Night Ambience"],
+    "description": "Soft rain falling in a quiet environment. A calming background sound perfect for sleep and relaxation.",
+    "image": "assets/images/rain.jpg",
+    "audio": "assets/audio/rainfall.aac",
+    "duration": 107
+  },
+  {
+    "id": 4,
+    "title": "Mountain Breeze",
+    "tag": "Reset",
+    "tags": ["Wind", "Nature", "Fresh Air"],
+    "description": "Cool wind flowing through peaceful mountain landscapes. A refreshing ambience that helps clear your mind.",
+    "image": "assets/images/mountain.webp",
+    "audio": "assets/audio/mountain_breeze.aac",
+    "duration": 208
+  },
+  {
+    "id": 5,
+    "title": "Water Stream",
+    "tag": "Calm",
+    "tags": ["Flowing Water", "Nature", "Relax"],
+    "description": "A gentle stream flowing over rocks with steady water sounds. Perfect for relaxation and quiet focus.",
+    "image": "assets/images/stream.webp",
+    "audio": "assets/audio/water_stream.aac",
+    "duration": 112
+  },
+  {
+    "id": 6,
+    "title": "Campfire Night",
+    "tag": "Reset",
+    "tags": ["Fire Crackle", "Night", "Warm Ambience"],
+    "description": "Crackling campfire sounds in a quiet night environment. A warm and cozy ambience for calm reflection.",
+    "image": "assets/images/campfire.jpg",
+    "audio": "assets/audio/campfire_night.aac",
+    "duration": 160
+  }
+]
